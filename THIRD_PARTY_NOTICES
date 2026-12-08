@@ -1,0 +1,68 @@
+Orca (stablyai/orca), v1.4.214, commit b8279cd039ee2acda6623918994141c1407e9a96
+https://github.com/stablyai/orca/tree/b8279cd039ee2acda6623918994141c1407e9a96
+
+Adapted sources:
+  src/shared/bots/bot-group-mentions.ts
+  src/shared/bot-quiet-result.ts
+  src/shared/bots/bot-group.ts (botGroupContext and fitBotGroupContext)
+  src/shared/bots/bot-group-schema.ts (group reply text)
+  src/main/bots/bot-group-turn-body.ts
+  src/main/bots/bot-group-mention-handoffs.ts
+  src/main/bots/bot-group-delivery.ts
+  src/main/bots/bot-group-turn-reservation.ts
+  src/main/native-chat/agent-session-wire/delivery/structured-agent-session-queued-messages.ts
+
+MIT License
+
+Copyright (c) 2026 Lovecast Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Cyborg2077/P5R-CallingCard (calling card assets bundled unmodified)
+https://github.com/Cyborg2077/P5R-CallingCard
+Bundled files: assets/calling-card/base.png, assets/calling-card/logo.png, assets/calling-card/KoreanKRSM.ttf
+The upstream project links to the skyventuree/p5cc tool (https://skyventuree.github.io/p5cc/).
+Upstream credits (from its README): Persona 5 © ATLUS. © SEGA. Calling card base by Elmind
+(https://www.deviantart.com/elmind). Persona 5 style text generator by @LzxHahaha, ported and
+modified by sorae42. Persona 5 logo and assets by ATLUS. The upstream project states the assets
+are used under fair use; they are bundled here with the DSH owner's approval.
+
+MIT License
+
+Copyright (c) 2022 Rosetta Emerson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
